@@ -1,674 +1,325 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta name="msvalidate.01" content="12471323EC1F4A9DFC77F24BC118C278" />
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="신속한 통관, 정확한 품목분류, 차별화된 관세 환급 서비스 - 연수관세사무소" />
-    <meta name="author" content="연수관세사무소" />
-    <title>추천 관세사무소 | 인천 연수관세사무소</title>
-    <!-- 카카오톡/SNS 링크 미리보기 설정 (Open Graph) 추가 -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="연수관세사무소" />
-    <meta property="og:description" content="신속한 통관, 정확한 품목분류, 차별화된 관세 환급 서비스" />
-    <meta property="og:image" content="assets/img/og_logo_black.png" /> 
-    <meta property="og:url" content="https://yscustoms.kr" />
-    <link class="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic" rel="stylesheet" type="text/css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
-    <link href="css/styles.css" rel="stylesheet" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인천 관세사무소 | 수출입통관·관세환급·EMS 통관 | 연수관세사무소</title>
+<meta name="description" content="인천 연수관세사무소. 수입통관, 수출통관, 원산지증명서, 관세환급, 관세조사, 식품·검역, EMS·핸드캐리·외화수표 통관을 대행합니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="연수관세사무소 | 수출입 통관·관세환급·EMS 통관"><meta property="og:description" content="신속한 통관, 정확한 품목분류, 관세환급과 세관 대응까지."><meta property="og:image" content="assets/img/og_logo_black.png"><meta property="og:url" content="https://yscustoms.kr">
+<link rel="icon" href="assets/favicon.ico"><link rel="canonical" href="https://yscustoms.kr">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+:root{--n:#002147;--n2:#00152e;--g:#C5A059;--gd:#7d5f22;--ink:#1f2a37;--m:#5b6878;--l:#e4e9ef;--p:#f5f7fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:var(--ink);line-height:1.7;word-break:keep-all}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.w{width:min(1160px,calc(100% - 40px));margin:auto}
 
-    <style>
-        /* --- 색상 테마 변수 정의 --- */
-        :root {
-            --ys-primary: #002147; /* 깊은 남색 (메인 색상) */
-            --ys-primary-rgb: 0, 33, 71;
-            --ys-secondary: #C5A059; /* 금색/황동색 (포인트 색상) */
-            --ys-secondary-rgb: 197, 160, 89;
-            --ys-dark: #00152e; /* 더 어두운 남색 */
-        }
+/* Header & Dropdown Navigation */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--l)}
+.nv{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;font-size:21px;color:var(--n);letter-spacing:-.6px;display:flex;align-items:center;gap:10px}
+.logo img{height:32px;width:auto}
+.mn{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.mn>div>a,.mn>a{padding:24px 12px;display:block;transition:color .2s}
+.mn>div>a:hover,.mn>a:hover{color:var(--gd)}
+.mn>div{position:relative}
+.dd{display:none;position:absolute;left:0;top:72px;min-width:240px;background:#fff;border:1px solid var(--l);box-shadow:0 12px 30px #00214715;border-radius:8px;padding:8px 0;z-index:60}
+.mn>div:hover .dd,.mn>div:focus-within .dd{display:block}
+.dd a{display:block;padding:10px 20px;font-size:14px;font-weight:500;color:var(--ink);transition:background .15s, color .15s}
+.dd a:hover{background:var(--p);color:var(--gd)}
+.cta{background:var(--n);color:#fff!important;border-radius:6px;padding:10px 18px!important;font-size:14px;margin-left:8px}
+.bg{display:none;background:none;border:1px solid var(--l);border-radius:6px;padding:8px 12px;font-size:14px}
 
-        /* 전체 배경 슬라이더 스타일 */
-        .masthead {
-            position: relative;
-            overflow: hidden;
-            min-height: 100vh;
-            padding: 0;
-            display: flex;
-            align-items: center;
-            z-index: 1;
-        }
+/* Hero */
+.hero{background:linear-gradient(110deg,rgba(0,21,46,.92),rgba(0,33,71,.86)),url('assets/img/bg1.jpg') center/cover,var(--n);color:#fff;padding:96px 0 0}
+.hg{display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center;padding-bottom:70px}
+.ey{color:#d7bd8c;font-weight:700;font-size:14px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.22;letter-spacing:-1.8px;margin:14px 0 20px}
+.hero p{font-size:18px;color:#dde6f0;max-width:640px;margin:0}
+.ac{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:6px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.b1{background:var(--g);color:var(--n)}.b2{border-color:#ffffff88;color:#fff}.b3{background:#fee500;color:#191919}
+.lg{text-align:center}.lg img{width:min(240px,100%);filter:drop-shadow(0 10px 20px rgba(0,0,0,0.3))}
 
-        .bg-slider {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -2;
-        }
+/* 빠른 메뉴 바 */
+.qk{background:#ffffff12;border-top:1px solid #ffffff26;backdrop-filter:blur(8px)}
+.qg{display:grid;grid-template-columns:repeat(4,1fr)}
+.qg a{padding:22px 24px;border-right:1px solid #ffffff26;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:10px;transition:background .2s}
+.qg a:last-child{border:0}.qg a:hover{background:#ffffff18}.qg small{display:block;font-weight:400;color:#c3d0de;font-size:13px;margin-top:2px}
 
-        .bg-slide {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-size: cover;
-            background-position: center;
-            opacity: 0;
-            transition: opacity 1.5s ease-in-out;
-        }
+/* Trust Bar */
+.tr{background:var(--p);border-bottom:1px solid var(--l)}
+.tr .w{display:flex;flex-wrap:wrap;gap:12px 40px;padding:18px 0;font-size:14px;font-weight:600;color:var(--n)}
+.tr i{color:var(--gd);margin-right:6px;font-size:16px}
 
-        .bg-slide.active {
-            opacity: 1;
-        }
+/* Sections */
+section{padding:84px 0}.sf{background:var(--p)}
+.hd{margin-bottom:44px}.hd small{color:var(--gd);font-weight:700;font-size:14px;letter-spacing:.5px}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.3;letter-spacing:-1px;color:var(--n);margin:6px 0 10px}
+.hd p{color:var(--m);margin:0;max-width:680px}
+.hd-flex{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 
-        .masthead::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 21, 46, 0.7); 
-            z-index: -1;
-        }
+/* 통관 프로세스 인포그래픽 (5단계) */
+.pr-wrap{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:10px}
+.pr-step{position:relative;background:#fff;border:1px solid var(--l);border-radius:12px;padding:26px 20px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.pr-step:hover{border-color:var(--g);box-shadow:0 12px 28px #0021470f;transform:translateY(-4px)}
+.pr-step:not(:last-child)::after{content:"\F285";font-family:"bootstrap-icons";position:absolute;right:-15px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--n);color:var(--g);font-size:12px;display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.pr-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.pr-num{font-size:12px;font-weight:800;letter-spacing:.5px;color:var(--gd);background:#C5A05922;padding:4px 10px;border-radius:20px}
+.pr-ico{width:44px;height:44px;border-radius:10px;background:var(--p);color:var(--n);display:flex;align-items:center;justify-content:center;font-size:21px;transition:.25s}
+.pr-step:hover .pr-ico{background:var(--n);color:var(--g)}
+.pr-step h3{font-size:17px;color:var(--n);margin:0 0 8px;line-height:1.35}
+.pr-step p{font-size:14px;color:var(--m);margin:0 0 16px;line-height:1.55}
+.pr-tip{font-size:12.5px;font-weight:600;color:var(--n);background:var(--p);padding:9px 11px;border-radius:6px;border-left:3px solid var(--g);line-height:1.45}
 
-        .ci-logo-box {
-            width: 320px;
-            height: 320px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+/* 6개 핵심 업무분야 카드 (3열 그리드) */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sv{display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--l);border-radius:10px;padding:30px;transition:.2s}
+.sv:hover{border-color:var(--g);box-shadow:0 12px 28px #0021470f;transform:translateY(-4px)}
+.sv i{font-size:30px;color:var(--gd)}.sv h3{margin:16px 0 10px;font-size:20px;color:var(--n)}
+.sv p{font-size:15px;color:var(--m);margin:0}
+.sv span{display:inline-flex;align-items:center;gap:4px;margin-top:18px;font-size:14px;font-weight:700;color:var(--n)}
+.sv:hover span{color:var(--gd)}
 
-        /* 금색으로 채워진 공통 스타일 설정 */
-        .btn-primary {
-            background-color: var(--ys-secondary) !important;
-            border-color: var(--ys-secondary) !important;
-            color: #ffffff !important;
-            font-weight: 700;
-            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
-            transition: all 0.3s ease;
-        }
-        .btn-primary:hover, .btn-primary:focus, .btn-primary:active {
-            background-color: var(--ys-primary) !important; 
-            border-color: var(--ys-primary) !important;
-            color: #ffffff !important;
-            box-shadow: 0 4px 15px rgba(0, 33, 71, 0.4);
-        }
-        .btn-primary.disabled, .btn-primary:disabled {
-            background-color: var(--ys-secondary) !important;
-            border-color: var(--ys-secondary) !important;
-            opacity: 0.65;
-        }
+/* 블로그 최신글 카드 */
+.bl-more{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--n);padding:10px 16px;border:1px solid var(--l);border-radius:6px;background:#fff;transition:.2s}
+.bl-more:hover{border-color:var(--g);color:var(--gd)}
+.bl-card{display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--l);border-radius:10px;padding:28px;transition:.2s}
+.bl-card:hover{border-color:var(--g);box-shadow:0 12px 28px #0021470f;transform:translateY(-4px)}
+.bl-meta{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--m);margin-bottom:12px}
+.bl-badge{background:#03c75a18;color:#029e47;font-weight:700;padding:3px 8px;border-radius:4px;font-size:11.5px}
+.bl-card h3{font-size:18px;color:var(--n);margin:0 0 10px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bl-card p{font-size:14px;color:var(--m);margin:0;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bl-link{display:inline-flex;align-items:center;gap:4px;margin-top:18px;font-size:13.5px;font-weight:700;color:var(--gd)}
 
-        .text-primary {
-            color: var(--ys-primary) !important;
-        }
+/* Profile */
+.pf{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+.pf img{width:100%;border-radius:10px;background:var(--p);border:1px solid var(--l)}
+.pf ul{list-style:none;padding:0;margin:20px 0;line-height:2.1}.pf li:before{content:"·";color:var(--gd);font-weight:900;margin-right:8px}
 
-        .bg-primary {
-            background-color: var(--ys-primary) !important;
-        }
+/* Contact */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.ci{display:grid;gap:20px;align-content:start;margin-top:16px}.ci div{display:flex;gap:14px;font-size:15px}.ci i{font-size:22px;color:var(--gd);margin-top:2px}.ci b{display:block;color:var(--n)}
+form{display:grid;gap:14px;background:#fff;padding:32px;border-radius:12px;border:1px solid var(--l)}
+label{font-size:14px;font-weight:600;color:var(--n)}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #c9d2dc;border-radius:6px;font:inherit;margin-top:6px}
+.ok,.er{display:none;padding:12px;border-radius:6px;font-size:14px}.ok{background:#e9f6f1;color:#18765c}.er{background:#fdeeee;color:#b3261e}
 
-        .divider {
-            border-color: var(--ys-secondary) !important; 
-            background-color: var(--ys-secondary) !important;
-            opacity: 1;
-        }
-        .divider-light {
-            border-color: #ffffff !important; 
-            background-color: #ffffff !important;
-        }
+/* Footer & Floating Kakao */
+footer{background:var(--n2);color:#c3d0de;padding:38px 0;font-size:13px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fl{position:fixed;right:24px;bottom:24px;z-index:60;background:#fee500;color:#191919;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 20px #0003;transition:transform .2s}
+.fl:hover{transform:scale(1.06)}
 
-        #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link.active {
-            color: var(--ys-secondary) !important;
-        }
-        #mainNav.navbar-shrink .navbar-brand {
-            color: var(--ys-primary) !important;
-        }
-        
-        .bg-dark {
-            background-color: var(--ys-dark) !important;
-        }
-
-        .nav-blog-link {
-            color: var(--ys-secondary) !important;
-            font-weight: 700;
-        }
-
-        /* 🖱️ 마우스 오버 시 열리는 하위 드롭다운 메뉴 스타일 */
-        @media (min-width: 992px) {
-            .nav-item.dropdown:hover .dropdown-menu {
-                display: block;
-                margin-top: 0;
-                animation: fadeIn 0.3s ease;
-            }
-        }
-        
-        .dropdown-menu {
-            border: none;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-            background-color: #ffffff;
-            border-radius: 8px;
-            padding: 0.5rem 0;
-        }
-
-        .dropdown-item {
-            color: var(--ys-primary) !important;
-            font-weight: 600;
-            padding: 0.6rem 1.5rem;
-            transition: all 0.2s ease;
-        }
-
-        .dropdown-item:hover {
-            background-color: var(--ys-primary) !important;
-            color: #ffffff !important;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* 🖼️ 서비스 6개 그리드 카드 스타일 (글래스모피즘 효과 적용) */
-        .service-grid-card {
-            position: relative;
-            overflow: hidden;
-            border-radius: 12px;
-            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-            background: #fff;
-            height: 280px;
-        }
-        .service-grid-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 30px rgba(0, 33, 71, 0.15);
-        }
-        .service-img-wrapper {
-            width: 100%;
-            height: 100%;
-            position: relative;
-        }
-        .service-img-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .service-grid-card:hover .service-img-wrapper img {
-            transform: scale(1.08);
-        }
-        .service-overlay-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            padding: 1.5rem;
-            background: linear-gradient(to top, rgba(0, 21, 46, 0.95) 40%, rgba(0, 21, 46, 0.6) 80%, rgba(0,21,46,0));
-            color: #fff;
-            transition: all 0.3s ease;
-        }
-        .service-grid-card:hover .service-overlay-caption {
-            background: linear-gradient(to top, rgba(0, 33, 71, 0.98) 50%, rgba(0, 33, 71, 0.7));
-        }
-
-        /* 💬 카카오톡 채널 플로팅 버튼 스타일 */
-        #kakao-floating-btn {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            width: 60px;
-            height: 60px;
-            background-color: #FEE500;
-            color: #191919;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 28px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-            z-index: 9999;
-            transition: all 0.3s ease;
-            text-decoration: none;
-        }
-        #kakao-floating-btn:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-        }
-        @media (max-width: 576px) {
-            #kakao-floating-btn {
-                bottom: 20px;
-                right: 20px;
-                width: 55px;
-                height: 55px;
-                font-size: 24px;
-            }
-        }
-    </style>
+@media(max-width:1040px){.pr-wrap{grid-template-columns:repeat(3,1fr)}.pr-step:nth-child(3)::after{display:none}}
+@media(max-width:960px){.bg{display:block}.mn{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--l);flex-direction:column;align-items:stretch;padding:8px 20px 16px;max-height:calc(100vh - 72px);overflow:auto}.mn.on{display:flex}.mn>div>a,.mn>a{padding:12px 4px}.dd{display:block;position:static;border:0;box-shadow:none;padding:0 0 6px 12px}.cta{text-align:center;margin:8px 0 0}
+.hg{grid-template-columns:1fr}.lg{display:none}.qg{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.pf,.ct{grid-template-columns:1fr}.qg a:nth-child(2){border-right:0}}
+@media(max-width:640px){.w{width:min(100% - 28px,1160px)}.hero{padding-top:64px}.hero p{font-size:16px}.ac .b{width:100%}section{padding:64px 0}.pr-wrap{grid-template-columns:1fr}.pr-step:not(:last-child)::after{content:"\F282";right:50%;top:auto;bottom:-17px;transform:translateX(50%)}.g3,.qg{grid-template-columns:1fr}.qg a{padding:16px 18px;font-size:14px;border-right:0;border-bottom:1px solid #ffffff26}.pf img{max-width:260px}.fl{right:14px;bottom:14px}}
+</style>
 </head>
-<body id="page-top">
-    <!-- 네비게이션 바 -->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
-        <div class="container px-4 px-lg-5">
-            <a class="navbar-brand" href="#page-top">연수 관세사무소</a>
-            <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-2 my-lg-0 align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="#about">소개</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#services">주요 서비스</a></li>
-                    
-                    <!-- 📑 하위 메뉴 (구상하신 6개 주요 업무 탭 완벽 반영) -->
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            주요 업무
-                        </a>
-                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="clearance.html">수출입 통관</a></li>
-                            <li><a class="dropdown-item" href="food.html">식품 검역</a></li>
-                            <li><a class="dropdown-item" href="animal.html">동물 검역</a></li>
-                            <li><a class="dropdown-item" href="ems.html">EMS 통관</a></li>
-                            <li><a class="dropdown-item" href="refund.html">관세 환급</a></li>
-                            <li><a class="dropdown-item" href="consulting.html">신규물품 컨설팅</a></li>
-                        </ul>
-                    </li>
-
-                    <li class="nav-item"><a class="nav-link" href="#portfolio">업무 영역</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">상담 신청</a></li>
-                    <li class="nav-item"><a class="nav-link nav-blog-link" href="https://blog.naver.com/ys-customs" target="_blank"><i class="bi-notebook me-1"></i>공식 블로그</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    
-    <!-- 마스트헤드/메인 슬라이더 -->
-    <header class="masthead">
-        <div class="bg-slider">
-            <div class="bg-slide active" style="background-image: url('assets/img/bg1.jpg');"></div>
-            <div class="bg-slide" style="background-image: url('assets/img/bg2.jpg');"></div>
-            <div class="bg-slide" style="background-image: url('assets/img/bg3.jpg');"></div>
-        </div>
-
-        <div class="container px-4 px-lg-5">
-            <div class="row gx-4 gx-lg-5 align-items-center">
-                <div class="col-lg-7 text-white text-center text-lg-start">
-                    <h1 class="text-white font-weight-bold mb-3" style="font-size: 3.2rem; line-height: 1.2;">
-                        성공 무역의 내비게이션<br>연수관세사무소
-                    </h1>
-                    <hr class="divider mx-auto mx-lg-0" />
-                    <p class="text-white-75 fs-4 mb-5">
-                        신속·정확한 수출입 통관과 까다로운 식약처 검역, 맞춤형 관세 환급 서비스로 중소기업의 무역 경쟁력을 확실히 지켜드립니다.
-                    </p>
-                    <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
-                        <a class="btn btn-primary btn-xl" href="#about">사무소 소개 보기</a>
-                        <a class="btn btn-primary btn-xl" href="https://blog.naver.com/ys-customs" target="_blank"><i class="bi-chat-right-text me-2"></i>공식 블로그 바로가기</a>
-                        <a class="btn btn-primary btn-xl" href="http://pf.kakao.com/_zHiXX" target="_blank" style="background-color: #FEE500 !important; border-color: #FEE500 !important; color: #191919 !important; box-shadow: 0 4px 15px rgba(254, 229, 0, 0.3);"><i class="bi-chat-fill me-2"></i>카카오톡 간편 상담하기</a>
-                    </div>
-                </div>
-                <div class="col-lg-5 d-flex justify-content-center justify-content-lg-end mt-5 mt-lg-0">
-                    <div class="ci-logo-box">
-                        <img src="assets/img/logo_symbol.png" alt="연수 관세사무소 심볼" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- About 섹션 (시간순 정렬 완벽 보정 및 정정 내용 반영) -->
-    <section class="page-section bg-primary" id="about">
-        <div class="container px-4 px-lg-5">
-            <div class="row gx-5 align-items-center justify-content-center">
-                <div class="col-md-5 col-lg-4 text-center mb-4 mb-md-0">
-                    <div class="profile-img-box" style="max-width: 300px; margin: 0 auto;">
-                        <img src="assets/img/profile_customs.jpg" alt="이정훈 대표 관세사 프로필" class="img-fluid rounded shadow" style="width: 100%; height: auto; object-fit: cover;">
-                    </div>
-                </div>
-                <div class="col-md-7 col-lg-7 text-center text-md-start text-white">
-                    <h2 class="mt-0 text-white font-weight-bold">이정훈 대표 관세사</h2>
-                    <hr class="divider divider-light mx-auto ms-md-0 mb-4" />
-                    
-                    <!-- 🕒 시간순 프로필 영역 -->
-                    <ul class="list-unstyled text-white-75 fs-6 mb-4" style="line-height: 2.0; padding-left: 0;">
-                        <li><i class="bi-check-circle-fill text-warning me-2"></i> 전) 제주개발공사 무역물류팀 근무</li>
-                        <li><i class="bi-check-circle-fill text-warning me-2"></i> 전) 위너스관세법인 통관 컨설팅 근무</li>
-                        <li><i class="bi-check-circle-fill text-warning me-2"></i> 전) 신경기베스코관세사무소 통관검역 근무</li>
-                        <li class="fw-bold text-white fs-5 mt-2"><i class="bi-arrow-right-circle-fill text-warning me-2"></i> 현) 연수관세사무소 대표관세사</li>
-                    </ul>
-                    
-                    <p class="text-white-75 fs-6 mb-4" style="line-height: 1.6;">
-                        연수 관세사무소는 실무 최전선에서 쌓아온 탄탄한 데이터 분석력을 바탕으로 중소기업과 개인사업자의 안전한 무역 파트너가 되어 드립니다. 까다로운 식약처 식품 및 유관 기관 검역, 잦은 보류가 발생하는 EMS 통관 해결부터 숨은 세액을 찾아내는 전략적 관세 환급까지 밀착 대행을 약속드립니다.
-                    </p>
-                    <a class="btn btn-light btn-xl" href="#services">서비스 영역 보기</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 주요 서비스 안내 섹션 (6개 핵심 내용 모두 일치화 유기적 개조) -->
-    <section class="page-section" id="services">
-        <div class="container px-4 px-lg-5">
-            <h2 class="text-center mt-0">주요 서비스 안내</h2>
-            <hr class="divider" />
-            <div class="row gx-4 gx-lg-5">
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-shield-check fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">1. 수출입 통관</h3>
-                        <p class="text-muted mb-0">안전하고 신속한 통관 프로세스 설계로 중소 유통상들의 반복 수입 물류 흐름을 완벽히 대행합니다.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-egg-fried fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">2. 식품 검역</h3>
-                        <p class="text-muted mb-0">식약처 최초 정밀검사부터 지옥의 한글표시사항(라벨링), 해외제조업소 사전 등록까지 한 번에 클리어합니다.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-brightness-high fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">3. 동물 검역</h3>
-                        <p class="text-muted mb-0">축산물, 수산물 및 복잡한 사료 요건확인 등 세관과 검역기관의 까다로운 행정 조율을 선제 대응합니다.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-box-seam fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">4. EMS 통관</h3>
-                        <p class="text-muted mb-0">국제우편 및 특송화물 간이통관 신청, 수입요건 미비로 발생한 세관 통관보류 문제를 신속하게 해결합니다.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-calculator fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">5. 관세 환급</h3>
-                        <p class="text-muted mb-0">과오납된 세액 분석, 철저한 수정 및 정산 작업을 통해 기업이 적법하게 돌려받아야 할 환급금을 극대화합니다.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="mt-4">
-                        <div class="mb-3"><i class="bi-search fs-1 text-primary"></i></div>
-                        <h3 class="h4 mb-2">6. 신규물품 컨설팅</h3>
-                        <p class="text-muted mb-0">화학·바이오 시약 및 기기부터 유행이 빠른 잡화까지, 수입 전 법적 리스크와 안전한 HS Code를 도출합니다.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 🖼️ 포트폴리오 개조 섹션 (사진 6장 클릭 시 각각의 단독 서브 페이지로 완벽 연결) -->
-    <div id="portfolio" class="py-5 bg-light">
-        <div class="container px-4 px-lg-5">
-            <h2 class="text-center mt-0">상세 업무 영역</h2>
-            <p class="text-center text-muted mb-4 small">각 이미지를 클릭하시면 전문 특화 안내 페이지로 안전하게 이동합니다.</p>
-            <hr class="divider mb-5" />
-            <div class="row g-4">
-                <!-- Card 1: 수출입통관 -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="clearance.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/1_clearance.jpg" alt="수출입통관 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">1. 수출입 통관 대행</div>
-                                    <p class="small text-white-50 mb-0">반복적 다빈도 수입 맞춤 신속 통관 관리</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <!-- Card 2: 식품검역 -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="food.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/2_food.jpg" alt="식품검역 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">2. 식품 검역 특화</div>
-                                    <p class="small text-white-50 mb-0">식약처 최초 정밀검사 및 라벨링 철저 케어</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <!-- Card 3: 동물검역 (사진 개선 요청 반영 완료) -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="animal.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/3_animal.jpg" alt="동물검역 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">3. 동물·축산물·사료 검역</div>
-                                    <p class="small text-white-50 mb-0">검역기관 서류 매칭 및 복잡한 안전성 검격 대행</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <!-- Card 4: EMS통관 -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="ems.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/4_ems.jpg" alt="EMS통관 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">4. 국제우편(EMS) 통관 보류</div>
-                                    <p class="small text-white-50 mb-0">우체국 간이통관 및 수입 통관 보류 긴급 해결</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <!-- Card 5: 환급 -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="refund.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/5_refund.jpg" alt="관세환급 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">5. 관세 환급 & 정산</div>
-                                    <p class="small text-white-50 mb-0">과오납 정정 신청 및 합리적 비용 환급 극대화</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <!-- Card 6: 신규물품 컨설팅 -->
-                <div class="col-lg-4 col-md-6">
-                    <a href="consulting.html" class="text-decoration-none">
-                        <div class="service-grid-card">
-                            <div class="service-img-wrapper">
-                                <img src="assets/img/portfolio/thumbnails/6_consulting.jpg" alt="신규물품 컨설팅 업무 이미지" />
-                                <div class="service-overlay-caption">
-                                    <div class="fw-bold fs-5 mb-1">6. 신규물품 HS Code 분석</div>
-                                    <p class="small text-white-50 mb-0">바이오·기계·화학 성분 정밀 매칭 및 리스크 예방</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
+<body id="top">
+<header><div class="w nv">
+<a class="logo" href="#top"><img src="assets/img/logo_symbol.png" alt="" onerror="this.style.display='none'">연수관세사무소</a>
+<button class="bg" aria-expanded="false" aria-controls="mn" onclick="var m=document.getElementById('mn');this.setAttribute('aria-expanded',m.classList.toggle('on'))">메뉴</button>
+<nav class="mn" id="mn" aria-label="주요 메뉴">
+  <div>
+    <a href="about.html">회사소개</a>
+    <div class="dd">
+      <a href="about.html">대표인사말</a>
     </div>
+  </div>
+  <div>
+    <a href="#services">업무분야</a>
+    <div class="dd">
+      <a href="clearance.html">수출입통관</a>
+      <a href="ems.html">EMS통관</a>
+      <a href="handcarry.html">핸드캐리통관</a>
+      <a href="food.html">수입식품·동축산물검역</a>
+      <a href="refund.html">관세환급</a>
+      <a href="consulting.html">FTA·원산지·외화수표·조사</a>
+    </div>
+  </div>
+  <div>
+    <a href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">소식/자료</a>
+    <div class="dd">
+      <a href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">블로그</a>
+    </div>
+  </div>
+  <a class="cta" href="#contact">상담 문의</a>
+</nav></div></header>
 
-    <!-- CTA 섹션 -->
-    <section class="page-section bg-dark text-white">
-        <div class="container px-4 px-lg-5 text-center">
-            <h2 class="mb-4">복잡하고 까다로운 수출입 통관부터 세액 환급까지, 연수관세사무소의 전문가가 책임집니다.</h2>
-            <a class="btn btn-light btn-xl" href="#contact">지금 무료 상담 신청하기</a>
-        </div>
-    </section>
+<main>
+<section class="hero" style="padding-bottom:0">
+<div class="w hg"><div>
+<div class="ey">인천 연수관세사무소</div>
+<h1>성공 무역의 내비게이션,<br>연수관세사무소</h1>
+<p>수출입 통관부터 검역, 관세환급, 세관 대응까지. 신고 전에 세율과 요건을 확인하고 필요한 서류를 먼저 안내합니다.</p>
+<div class="ac"><a class="b b1" href="#contact">상담 문의</a><a class="b b2" href="#services">업무분야 보기</a><a class="b b3" href="http://pf.kakao.com/_zHiXX" target="_blank" rel="noopener"><i class="bi bi-chat-fill"></i> 카카오톡 상담</a></div>
+</div><div class="lg"><img src="assets/img/logo_symbol.png" alt="연수관세사무소 심볼"></div></div>
 
-    <!-- Contact 섹션 -->
-    <section class="page-section" id="contact">
-        <div class="container px-4 px-lg-5">
-            <div class="row gx-4 gx-lg-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6 text-center">
-                    <h2 class="mt-0">빠르고 친절하게 안내해 드리겠습니다</h2>
-                    <hr class="divider" />
-                    <p class="text-muted mb-5">
-                        수출입 통관, 까다로운 HS Code 분류, 식품 검역, 관세 환급 등 궁금하신 점을 남겨주시면 담당 관세사가 확인 후 신속하게 연락드리겠습니다.<br>
-                        <span class="small">사무소의 다양한 통관 성공 사례와 관세 정보는 <a href="https://blog.naver.com/ys-customs" target="_blank" class="text-primary fw-bold">공식 블로그</a>에서도 상시 확인하실 수 있습니다.</span>
-                    </p>
-                </div>
-            </div>
-            <div class="row gx-4 gx-lg-5 justify-content-center mb-5">
-                <div class="col-lg-6">
-                    <form id="staticContactForm">
-                        <input type="hidden" name="apiKey" value="9b2e8c61-f3a4-4712-b8d5-0cc1f45e7391">
+<div class="qk"><div class="w qg">
+<a href="ems.html"><span>EMS 통관 안내<small>통관 안내서를 받으셨나요?</small></span>›</a>
+<a href="clearance.html"><span>수출입통관 의뢰<small>품목·거래 국가 상담</small></span>›</a>
+<a href="food.html"><span>식품·검역 센터<small>식약처 및 동물검역 신고</small></span>›</a>
+<a href="refund.html"><span>관세환급 상담<small>환급 가능 여부 검토</small></span>›</a>
+</div></div></section>
 
-                        <div class="form-floating mb-3">
-                            <input class="form-control" id="company" name="company" type="text" placeholder="회사명 또는 개인인 경우 '개인' 입력..." />
-                            <label for="company">회사명 / 기관명 (개인은 '개인' 기재)</label>
-                        </div>
+<div class="tr"><div class="w">
+<span><i class="bi bi-person-check"></i>대표 관세사 직접 소통·전담</span>
+<span><i class="bi bi-shield-check"></i>신고 전 세액·요건 철저 검토</span>
+<span><i class="bi bi-box-seam"></i>수출입·EMS·검역·환급 신속 처리</span>
+</div></div>
 
-                        <div class="form-floating mb-3">
-                            <input class="form-control" id="name" name="name" type="text" placeholder="성함을 입력하세요..." required />
-                            <label for="name">성함 / 담당자명 (필수)</label>
-                        </div>
+<section id="process"><div class="w">
+<div class="hd"><small>CUSTOMS PROCESS</small><h2>한눈에 보는 수출입 통관 프로세스</h2><p>선적 전 사전 검토부터 통관 후 관세환급까지, 대표 관세사가 5단계 전 과정을 빈틈없이 관리합니다.</p></div>
+<div class="pr-wrap">
+  <div class="pr-step">
+    <div>
+      <div class="pr-top"><span class="pr-num">STEP 01</span><div class="pr-ico"><i class="bi bi-search"></i></div></div>
+      <h3>사전 요건·HS 검토</h3>
+      <p>선적 전 품목분류(HS Code)와 예상 세액, 식약처·검역·KC인증 등 수입 요건을 미리 점검합니다.</p>
+    </div>
+    <div class="pr-tip">요건 누락으로 인한 폐기·반송 리스크 사전 차단</div>
+  </div>
+  <div class="pr-step">
+    <div>
+      <div class="pr-top"><span class="pr-num">STEP 02</span><div class="pr-ico"><i class="bi bi-file-earmark-check"></i></div></div>
+      <h3>서류 확인 및 과세평가</h3>
+      <p>인보이스, 패킹리스트, B/L 및 FTA 원산지증명서를 대조하고 인코텀즈별 과세가격을 산출합니다.</p>
+    </div>
+    <div class="pr-tip">FTA 협정세율 적용으로 합법적 관세 절감</div>
+  </div>
+  <div class="pr-step">
+    <div>
+      <div class="pr-top"><span class="pr-num">STEP 03</span><div class="pr-ico"><i class="bi bi-building-check"></i></div></div>
+      <h3>세관 신고 및 검사 대응</h3>
+      <p>UNI-PASS로 신고서를 전송하고, 서류제출 보완 및 세관 현품검사 지정 시 입회하여 대응합니다.</p>
+    </div>
+    <div class="pr-tip">세관 심사·현품검사 신속 소명 및 입회 지원</div>
+  </div>
+  <div class="pr-step">
+    <div>
+      <div class="pr-top"><span class="pr-num">STEP 04</span><div class="pr-ico"><i class="bi bi-truck"></i></div></div>
+      <h3>세금 납부 및 물품 반출</h3>
+      <p>산출된 관·부가세 납부 안내 후 신고필증을 교부받아 보세구역에서 화물을 신속히 반출합니다.</p>
+    </div>
+    <div class="pr-tip">지체 없는 통관 수리로 물류 보관료 최소화</div>
+  </div>
+  <div class="pr-step">
+    <div>
+      <div class="pr-top"><span class="pr-num">STEP 05</span><div class="pr-ico"><i class="bi bi-arrow-repeat"></i></div></div>
+      <h3>관세환급·사후 관리</h3>
+      <p>수출용 원재료 관세환급, 세액 경정청구, FTA 사후검증 및 관세조사 대비 증빙을 관리합니다.</p>
+    </div>
+    <div class="pr-tip">통관 완료 후에도 이어지는 맞춤형 사후 케어</div>
+  </div>
+</div>
+</div></section>
 
-                        <div class="form-floating mb-3">
-                            <input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" required />
-                            <label for="email">이메일 주소 (필수)</label>
-                        </div>
+<section class="sf" id="services"><div class="w"><div class="hd"><small>EXPERTISE</small><h2>상세 업무분야</h2><p>핵심 6대 업무를 확인해 보세요. 준비서류와 전문적인 진행 방식을 안내합니다.</p></div>
+<div class="g3">
+<a class="sv" href="clearance.html"><div><i class="bi bi-box-seam"></i><h3>1. 수출입통관</h3><p>수입 및 수출신고 대행. 선적 전에 HS코드 품목분류, 세율, 요건을 확인하고 예상 세액을 안내합니다.</p></div><span>자세히 보기 ›</span></a>
+<a class="sv" href="ems.html"><div><i class="bi bi-envelope-paper"></i><h3>2. EMS통관</h3><p>통관 안내서를 받은 개인·사업자의 일반수입신고, 구매내역 검토 및 통관보류를 상담합니다.</p></div><span>자세히 보기 ›</span></a>
+<a class="sv" href="handcarry.html"><div><i class="bi bi-suitcase-lg"></i><h3>3. 핸드캐리통관</h3><p>납기·출장으로 직접 들고 입출국하는 샘플, 부품, 판매용 물품의 휴대품 통관을 지원합니다.</p></div><span>자세히 보기 ›</span></a>
+<a class="sv" href="food.html"><div><i class="bi bi-egg-fried"></i><h3>4. 수입식품·동축산물검역</h3><p>식약처 수입신고, 한글표시사항 검토 및 농림축산검역본부 지정검역물(축산물 등) 검역 대행.</p></div><span>자세히 보기 ›</span></a>
+<a class="sv" href="refund.html"><div><i class="bi bi-cash-coin"></i><h3>5. 관세환급</h3><p>수출용 원재료 환급, 간이정액환급, 과다 납부 세액(경정청구) 등 맞춤형 환급을 대행합니다.</p></div><span>자세히 보기 ›</span></a>
+<a class="sv" href="consulting.html"><div><i class="bi bi-shield-check"></i><h3>6. FTA·원산지·외화수표·조사</h3><p>FTA 원산지증명서 발급 및 인증수출자, 고액 외화수표 통관 신고, 관세조사·세관 심사 대응.</p></div><span>자세히 보기 ›</span></a>
+</div></div></section>
 
-                        <div class="form-floating mb-3">
-                            <input class="form-control" id="phone" name="phone" type="tel" placeholder="010-0000-0000" required />
-                            <label for="phone">연락처 (필수)</label>
-                        </div>
+<section id="blog"><div class="w">
+<div class="hd hd-flex">
+  <div><small>CUSTOMS INSIGHT</small><h2>최신 통관 실무·사례 안내</h2><p>연수관세사무소 공식 블로그의 최신 통관 가이드와 실무 사례를 실시간으로 확인하세요.</p></div>
+  <a class="bl-more" href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">블로그 전체보기 <i class="bi bi-box-arrow-up-right"></i></a>
+</div>
+<div class="g3" id="blog-posts">
+  <a class="bl-card" href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">
+    <div>
+      <div class="bl-meta"><span class="bl-badge">NAVER BLOG</span><span>실무 가이드</span></div>
+      <h3>EMS 국제우편 통관보류 및 간이통관 안내서 받았을 때 대처법</h3>
+      <p>해외 직구나 사업용 샘플이 세관에 보류되었을 때 일반수입신고 전환 절차와 필요 서류를 안내합니다.</p>
+    </div>
+    <span class="bl-link">글 읽어보기 ›</span>
+  </a>
+  <a class="bl-card" href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">
+    <div>
+      <div class="bl-meta"><span class="bl-badge">NAVER BLOG</span><span>식품·검역</span></div>
+      <h3>수입 식품·기구 및 용기포장 첫 수입 시 식약처 정밀검사 체크리스트</h3>
+      <p>선적 전 반드시 확인해야 할 재질별 성분 분석, 한글표시사항 기준 및 정밀검사 소요 기간을 정리했습니다.</p>
+    </div>
+    <span class="bl-link">글 읽어보기 ›</span>
+  </a>
+  <a class="bl-card" href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">
+    <div>
+      <div class="bl-meta"><span class="bl-badge">NAVER BLOG</span><span>FTA·관세환급</span></div>
+      <h3>FTA 원산지증명서 활용과 수출용 원재료 관세환급으로 비용 절감하기</h3>
+      <p>협정세율 적용을 위한 원산지 결정기준 확인 방법과 간이정액환급 대상 여부를 쉽게 설명해 드립니다.</p>
+    </div>
+    <span class="bl-link">글 읽어보기 ›</span>
+  </a>
+</div>
+</div></section>
 
-                        <div class="form-floating mb-3">
-                            <textarea class="form-control" id="message" name="message" placeholder="문의 사항 혹은 특이 서류 내용을 입력하세요..." style="height: 10rem" required></textarea>
-                            <label for="message">문의 내용 (품목 설명 및 문의 사항 상세 기재) (필수)</label>
-                        </div>
+<section class="sf" id="about"><div class="w pf">
+<img src="assets/img/profile_customs.jpg" alt="이정훈 대표 관세사">
+<div><div class="hd" style="margin:0"><small>CUSTOMS BROKER</small><h2>이정훈 대표 관세사</h2></div>
+<ul><li>전) 제주개발공사 무역물류팀 근무</li><li>전) 위너스관세법인 통관 컨설팅 근무</li><li>전) 신경기베스코관세사무소 통관검역 근무</li><li><b>현) 연수관세사무소 대표관세사</b></li></ul>
+<p style="color:var(--m);margin:0">실무에서 쌓은 경험으로 중소기업과 개인사업자의 통관, 식품·동물검역, EMS 보류, 관세환급까지 직접 챙깁니다.</p></div></div></section>
 
-                        <div class="d-none" id="submitSuccessMessage">
-                            <div class="text-center mb-3 p-3 rounded bg-light">
-                                <div class="fw-bolder text-success fs-5 mb-2">🎉 문의가 성공적으로 접수되었습니다!</div>
-                                <p class="small text-muted mb-0">연수 관세사무소에서 내용을 확인 후 빠른 시일 내에 연락드리겠습니다.</p>
-                            </div>
-                        </div>
+<section id="contact"><div class="w ct"><div>
+<div class="hd" style="margin:0"><small>CONTACT</small><h2>상담 문의</h2><p>품목과 문의 내용을 남겨주시면 담당 관세사가 확인 후 연락드립니다.</p></div>
+<div class="ci"><div><i class="bi bi-telephone"></i><span><b>대표 번호</b><a href="tel:01072270109">010-7227-0109</a></span></div>
+<div><i class="bi bi-envelope"></i><span><b>이메일</b><a href="mailto:jh.lee@yscustoms.kr">jh.lee@yscustoms.kr</a></span></div>
+<div><i class="bi bi-geo-alt"></i><span><b>사무소 위치</b>인천광역시 남동구 청능대로 581, 광성프라자 503-103호</span></div>
+<div><i class="bi bi-chat-fill"></i><span><b>카카오톡</b><a href="http://pf.kakao.com/_zHiXX" target="_blank" rel="noopener">채널로 바로 상담</a></span></div>
+<div><i class="bi bi-journal-text"></i><span><b>공식 블로그</b><a href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">통관 정보와 사례 보기</a></span></div></div>
+</div>
+<form id="f"><input type="hidden" name="apiKey" value="9b2e8c61-f3a4-4712-b8d5-0cc1f45e7391">
+<label>회사명 / 기관명 (개인은 '개인')<input name="company"></label>
+<label>성함 / 담당자명 (필수)<input name="name" required></label>
+<label>이메일 (필수)<input name="email" type="email" required></label>
+<label>연락처 (필수)<input name="phone" type="tel" required></label>
+<label>문의 내용 (필수)<textarea name="message" rows="5" required placeholder="품목, 거래 국가, 우편물번호 등을 적어주세요."></textarea></label>
+<div class="ok" id="ok" role="status">문의가 접수되었습니다. 확인 후 연락드리겠습니다.</div><div class="er" id="er" role="alert">전송 중 오류가 발생했습니다. 잠시 후 다시 시도하거나 카카오톡으로 문의해 주세요.</div>
+<button class="b b1" id="sb" type="submit">문의 보내기</button></form></div></section>
+</main>
 
-                        <div class="d-none" id="submitErrorMessage">
-                            <div class="text-center text-danger mb-3 p-3 rounded bg-light">
-                                메시지 전송 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.
-                            </div>
-                        </div>
+<footer><div class="w"><div>연수관세사무소 | 대표관세사 이정훈 | 사업자등록번호 765-54-00852 | 인천광역시 남동구 청능대로 581, 광성프라자 503-103호</div><div>Copyright © 2026 연수관세사무소. All Rights Reserved.</div></div></footer>
+<a class="fl" href="http://pf.kakao.com/_zHiXX" target="_blank" rel="noopener" aria-label="카카오톡 상담"><i class="bi bi-chat-fill"></i></a>
 
-                        <div class="d-grid">
-                            <button class="btn btn-primary btn-xl" id="submitButton" type="submit">문의 보내기</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-            
-            <div class="row gx-4 gx-lg-5 justify-content-center">
-                <div class="col-lg-4 text-center mb-3">
-                    <i class="bi-telephone fs-2 mb-2 text-primary"></i>
-                    <div class="fw-bold">대표 번호</div>
-                    <div class="text-muted">010-7227-0109</div>
-                </div>
-                <div class="col-lg-4 text-center mb-3">
-                    <i class="bi-envelope fs-2 mb-2 text-primary"></i>
-                    <div class="fw-bold">이메일 문의</div>
-                    <div class="text-muted">jh.lee@yscustoms.kr</div>
-                </div>
-                <div class="col-lg-4 text-center mb-3">
-                    <a href="https://blog.naver.com/ys-customs" target="_blank" style="text-decoration: none; color: inherit;">
-                        <i class="bi-notebook fs-2 mb-2 text-primary"></i>
-                        <div class="fw-bold">공식 블로그 바로가기</div>
-                        <div class="text-muted">클릭하시면 블로그로 연결됩니다</div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+<script>
+document.querySelectorAll('#mn a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mn').classList.remove('on')});});
 
-    <!-- Footer -->
-    <footer class="bg-light py-5">
-        <div class="container px-4 px-lg-5">
-            <div class="small text-center text-muted mb-2">
-                연수 관세사무소 | 대표관세사: 이정훈 | 사업자등록번호: 765-54-00852
-            </div>
-            <div class="small text-center text-muted">
-                Copyright &copy; 2026 - 연수 관세사무소. All Rights Reserved.
-            </div>
-        </div>
-    </footer>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=this,b=document.getElementById('sb'),o=document.getElementById('ok'),r=document.getElementById('er');b.disabled=true;b.textContent='전송 중...';o.style.display=r.style.display='none';
+var d={};new FormData(f).forEach(function(v,k){d[k]=v});
+fetch('https://api.staticforms.dev/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(x){return x.json()}).then(function(j){if(j.success){o.style.display='block';f.reset();b.textContent='접수 완료'}else{throw 0}}).catch(function(){r.style.display='block';b.disabled=false;b.textContent='문의 보내기'});});
 
-    <!-- 💬 카카오톡 채널 플로팅 버튼 -->
-    <a href="http://pf.kakao.com/_zHiXX" target="_blank" id="kakao-floating-btn" title="카카오톡 간편 상담">
-        <i class="bi-chat-fill"></i>
-    </a>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
-    <script src="js/scripts.js"></script>
-    <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const slides = document.querySelectorAll('.bg-slide');
-            let currentSlide = 0;
-
-            function nextSlide() {
-                slides[currentSlide].classList.remove('active');
-                currentSlide = (currentSlide + 1) % slides.length;
-                slides[currentSlide].classList.add('active');
-            }
-
-            setInterval(nextSlide, 3000);
-        });
-    </script>
-    <script>
-        document.getElementById('staticContactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-
-            const form = this;
-            const button = document.getElementById('submitButton');
-            const successMessage = document.getElementById('submitSuccessMessage');
-            const errorMessage = document.getElementById('submitErrorMessage');
-
-            button.disabled = true;
-            button.innerText = '전송 중...';
-
-            const formData = new FormData(form);
-            const object = {};
-            formData.forEach((value, key) => object[key] = value);
-            const json = JSON.stringify(object);
-
-            fetch('https://api.staticforms.dev/submit', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: json
-            })
-            .then(async (response) => {
-                let res = await response.json();
-                if (res.success) {
-                    successMessage.classList.remove('d-none');
-                    errorMessage.classList.add('d-none');
-                    form.reset();
-                    button.innerText = '접수 완료';
-                } else {
-                    errorMessage.classList.remove('d-none');
-                    successMessage.classList.add('d-none');
-                    button.disabled = false;
-                    button.innerText = '문의 보내기';
-                }
-            })
-            .catch(error => {
-                console.log(error);
-                errorMessage.classList.remove('d-none');
-                successMessage.classList.add('d-none');
-                button.disabled = false;
-                button.innerText = '문의 보내기';
-            });
-        });
-    </script>
-</body>
-</html>
+(function loadNaverBlog(){
+  var rssUrl = encodeURIComponent('https://rss.blog.naver.com/ys-customs.xml');
+  var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + rssUrl;
+  fetch(apiUrl)
+    .then(function(res){ return res.json(); })
+    .then(function(data){
+      if(data.status === 'ok' && Array.isArray(data.items) && data.items.length > 0){
+        var container = document.getElementById('blog-posts');
+        var posts = data.items.slice(0, 3);
+        container.innerHTML = posts.map(function(item){
+          var cleanDesc = (item.description || '').replace(/<[^>]*>?/gm, '').replace(/\s+/g, ' ').trim();
+          var dateStr = item.pubDate ? item.pubDate.split(' ')[0] : '';
+          var safeTitle = item.title.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          var safeDesc = cleanDesc.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return '<a class="bl-card" href="' + item.link + '" target="_blank" rel="noopener">' +
+            '<div>' +
+              '<div class="bl-meta"><span class="bl-badge">NAVER BLOG</span><span>' + dateStr + '</span></div>' +
+              '<h3>' + safeTitle + '</h3>' +
+              '<p>' + (safeDesc || '연수관세사무소 공식 블로그에서 자세한 내용을 확인하세요.') + '</p>' +
+            '</div>' +
+            '<span class="bl-link">글 읽어보기 ›</span>' +
+          '</a>';
+        }).join('');
+      }
+    })
+    .catch(function(){});
+})();
+</script>
+</body></html>
