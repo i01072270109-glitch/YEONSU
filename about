@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="인천 연수관세사무소 대표인사말 및 회사소개. 이정훈 대표 관세사의 전문성과 신뢰를 바탕으로 한 수출입 통관 파트너.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="대표인사말 및 회사소개 | 연수관세사무소">
+  <meta property="og:description" content="정확한 품목분류와 신속한 통관으로 고객의 성공적인 무역을 지원하는 연수관세사무소입니다.">
+  <meta property="og:url" content="https://yscustoms.kr/about">
+  <title>대표인사말 및 회사소개 | 연수관세사무소</title>
+  <link rel="canonical" href="https://yscustoms.kr/about">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root{--n:#002147;--n2:#00152e;--g:#C5A059;--gd:#7d5f22;--ink:#1f2a37;--m:#5b6878;--l:#e4e9ef;--p:#f5f7fa}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+    body{margin:0;font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:var(--ink);line-height:1.7;word-break:keep-all}
+    a{color:inherit;text-decoration:none}
+    .w{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--l)}
+    .nv{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-weight:800;font-size:21px;color:var(--n);letter-spacing:-.6px;display:flex;align-items:center;gap:10px}
+    .logo img{height:32px;width:auto}
+    .mn{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+    .mn>div>a,.mn>a{padding:24px 12px;display:block;transition:color .2s}
+    .mn>div>a:hover,.mn>a:hover{color:var(--gd)}
+    .mn>div{position:relative}
+    .dd{display:none;position:absolute;left:0;top:72px;min-width:240px;background:#fff;border:1px solid var(--l);box-shadow:0 12px 30px #00214715;border-radius:8px;padding:8px 0;z-index:60}
+    .mn>div:hover .dd,.mn>div:focus-within .dd{display:block}
+    .dd a{display:block;padding:10px 20px;font-size:14px;font-weight:500;color:var(--ink);transition:background .15s, color .15s}
+    .dd a:hover{background:var(--p);color:var(--gd)}
+    .cta{background:var(--n);color:#fff!important;border-radius:6px;padding:10px 18px!important;font-size:14px;margin-left:8px}
+    .bg{display:none;background:none;border:1px solid var(--l);border-radius:6px;padding:8px 12px;font-size:14px}
+    .hero{background:linear-gradient(110deg,rgba(0,21,46,.92),rgba(0,33,71,.86)),url('assets/img/bg_about.jpg') center/cover,var(--n);color:#fff;padding:96px 0 80px}
+    .ey{color:#d7bd8c;font-weight:700;font-size:14px}
+    h1{font-size:clamp(34px,5vw,52px);line-height:1.22;letter-spacing:-1.8px;margin:14px 0 20px}
+    .hero p{font-size:18px;color:#dde6f0;max-width:680px;margin:0}
+    section{padding:84px 0}.sf{background:var(--p)}
+    .hd{margin-bottom:44px}.hd small{color:var(--gd);font-weight:700;font-size:14px;letter-spacing:.5px}
+    h2{font-size:clamp(26px,3.4vw,36px);line-height:1.3;letter-spacing:-1px;color:var(--n);margin:6px 0 10px}
+    .hd p{color:var(--m);margin:0;max-width:680px}
+    .pf-grid{display:grid;grid-template-columns:340px 1fr;gap:54px;align-items:center}
+    .pf-img{width:100%;border-radius:12px;background:var(--p);border:1px solid var(--l);box-shadow:0 12px 30px rgba(0,33,71,.08)}
+    .pf-list{list-style:none;padding:0;margin:24px 0;line-height:2.2}
+    .pf-list li:before{content:"·";color:var(--gd);font-weight:900;margin-right:10px;font-size:20px}
+    .quote-box{background:#fff;border-left:4px solid var(--g);padding:30px;border-radius:0 8px 8px 0;border-top:1px solid var(--l);border-right:1px solid var(--l);border-bottom:1px solid var(--l);margin:24px 0;font-size:17px;color:var(--n);font-weight:600;line-height:1.6}
+    footer{background:var(--n2);color:#c3d0de;padding:38px 0;font-size:13px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .fl{position:fixed;right:24px;bottom:24px;z-index:60;background:#fee500;color:#191919;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 20px #0003}
+    @media(max-width:960px){.bg{display:block}.mn{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--l);flex-direction:column;align-items:stretch;padding:8px 20px 16px}.mn.on{display:flex}.mn>div>a,.mn>a{padding:12px 4px}.dd{display:block;position:static;border:0;box-shadow:none;padding:0 0 6px 12px}.cta{text-align:center;margin:8px 0 0}.pf-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header><div class="w nv">
+    <a class="logo" href="index.html"><img src="assets/img/logo_symbol.png" alt="" onerror="this.style.display='none'">연수관세사무소</a>
+    <button class="bg" aria-expanded="false" aria-controls="mn" onclick="var m=document.getElementById('mn');this.setAttribute('aria-expanded',m.classList.toggle('on'))">메뉴</button>
+    <nav class="mn" id="mn" aria-label="주요 메뉴">
+      <div>
+        <a href="about.html">회사소개</a>
+        <div class="dd">
+          <a href="about.html">대표인사말</a>
+        </div>
+      </div>
+      <div>
+        <a href="index.html#services">업무분야</a>
+        <div class="dd">
+          <a href="clearance.html">수출입통관</a>
+          <a href="ems.html">EMS통관</a>
+          <a href="handcarry.html">핸드캐리통관</a>
+          <a href="food.html">수입식품·동축산물검역</a>
+          <a href="refund.html">관세환급</a>
+          <a href="consulting.html">FTA·원산지·외화수표·조사</a>
+        </div>
+      </div>
+      <div>
+        <a href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">소식/자료</a>
+        <div class="dd">
+          <a href="https://blog.naver.com/ys-customs" target="_blank" rel="noopener">블로그</a>
+        </div>
+      </div>
+      <a class="cta" href="index.html#contact">상담 문의</a>
+    </nav>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="w">
+        <div class="ey">CEO GREETING & ABOUT US</div>
+        <h1>신뢰와 전문성으로 함께하는<br>연수관세사무소입니다</h1>
+        <p>정확한 품목분류와 신속한 통관, 그리고 철저한 사후 관리를 통해 귀사의 무역 파트너가 되어 드립니다.</p>
+      </div>
+    </section>
+
+    <section id="greeting">
+      <div class="w">
+        <div class="hd"><small>REPRESENTATIVE GREETING</small><h2>대표 관세사 인사말</h2><p>연수관세사무소를 찾아주신 고객 여러분께 진심으로 감사드립니다.</p></div>
+        <div class="quote-box">
+          "성공적인 무역의 시작은 철저한 사전 검토와 정확한 통관에서 출발합니다."
+        </div>
+        <p style="font-size:16px;color:var(--m);line-height:1.8;margin-bottom:20px;">
+          안녕하십니까, 연수관세사무소 대표관세사 이정훈입니다. 급변하는 글로벌 무역 환경 속에서 기업들이 겪는 통관 지연, 세관 심사, 그리고 복잡한 요건 규제는 비즈니스의 성패를 좌우하는 중요한 요소입니다.
+        </p>
+        <p style="font-size:16px;color:var(--m);line-height:1.8;margin-bottom:20px;">
+          저희 연수관세사무소는 다년간 현장에서 쌓아온 실무 경험과 전문 지식을 바탕으로, 수출입 통관뿐만 아니라 식약처 및 검역본부의 까다로운 요건 확인, FTA 원산지 컨설팅, 관세환급, 그리고 사후 세관 대응까지 대표 관세사가 직접 소통하며 책임지고 해결해 드립니다.
+        </p>
+        <p style="font-size:16px;color:var(--m);line-height:1.8;margin:0;">
+          언제나 고객의 입장에서 고민하고 실질적인 비용 절감과 물류 안정을 안겨드리는 든든한 무역 동반자가 될 것을 약속드립니다. 감사합니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="sf" id="about">
+      <div class="w pf-grid">
+        <img class="pf-img" src="assets/img/profile_customs.jpg" alt="이정훈 대표 관세사 프로필">
+        <div>
+          <div class="hd" style="margin:0"><small>CUSTOMS BROKER PROFILE</small><h2>이정훈 대표 관세사</h2></div>
+          <ul class="pf-list">
+            <li><b>현) 연수관세사무소 대표관세사</b></li>
+            <li>전) 제주개발공사 무역물류팀 근무</li>
+            <li>전) 위너스관세법인 통관 컨설팅 근무</li>
+            <li>전) 신경기베스코관세사무소 통관검역 근무</li>
+          </ul>
+          <p style="color:var(--m);margin-top:20px;">중소기업, 스타트업 및 개인사업자의 수출입 통관, 식품·동물검역, EMS 통관 보류 해소, 관세환급까지 현장 중심의 맞춤형 실무 서비스를 제공하고 있습니다.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="w"><div>연수관세사무소 | 대표관세사 이정훈 | 사업자등록번호 765-54-00852 | 인천광역시 남동구 청능대로 581, 광성프라자 503-103호</div><div>Copyright © 2026 Yeonsu Customs. All Rights Reserved.</div></div></footer>
+  <a class="fl" href="http://pf.kakao.com/_zHiXX" target="_blank" rel="noopener" aria-label="카카오톡 상담"><i class="bi bi-chat-fill"></i></a>
+  <script>document.querySelectorAll('#mn a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mn').classList.remove('on')});});</script>
+</body>
+</html>
